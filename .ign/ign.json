@@ -4,12 +4,12 @@
     "path": "swift-v1",
     "ref": "main"
   },
-  "hash": "644f83db91d11b45a4a8a735ddb70723c4a90c7182498bd7f7e4905815f7c44a",
+  "hash": "6b2c2fb7126db9ad5208789dddab37fde814e504670cf9ea2d2ba6d685c3f931",
   "metadata": {
-    "generated_at": "2026-08-24T17:50:34.58745+09:00",
-    "generated_by": "ign checkout",
+    "generated_at": "2026-12-14T18:11:57.510579+09:00",
+    "generated_by": "ign update",
     "template_name": "swift-v1",
     "template_version": "1.0.0",
-    "ign_version": "0.1.25"
+    "ign_version": "0.1.26"
   }
 }
